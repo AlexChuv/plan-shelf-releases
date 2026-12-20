@@ -53,6 +53,6 @@ All your plans in one view: what each one is on, and what comes next.
 
 Get the latest version from [**Releases**](https://github.com/AlexChuv/plan-shelf-releases/releases/latest): download the zip, unzip it, and move **Plan Shelf** to Applications. Needs macOS 14 or later.
 
-Current builds aren't notarized by Apple yet. The first time, macOS blocks the app: open **System Settings → Privacy & Security** and click **Open Anyway**. Later updates install without this.
+The app is signed and notarized by Apple.
 
 On first launch, Plan Shelf asks for **Accessibility**, so it can read the text you select and paste tasks. Without it, it still works through the clipboard.
